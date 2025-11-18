@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITSIN - Quality Is Our Pride</title>
+    <meta name="description" content="Science-Driven Nutrition & Veterinary Care. Premium fortified foods, dehydrated ingredients, and veterinary solutions.">
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background-color: #2EA44F;
+            color: white;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .hero {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+        .hero-slider {
+            display: flex;
+            width: 400%;
+            animation: slide 16s infinite;
+        }
+        .slide {
+            width: 25%;
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .slide h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        .slide p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .cta-button {
+            background-color: #2EA44F;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-25%); }
+            50% { transform: translateX(-50%); }
+            75% { transform: translateX(-75%); }
+            100% { transform: translateX(0); }
+        }
+        section {
+            padding: 50px 0;
+        }
+        .featured-categories, .why-choose, .featured-products {
+            text-align: center;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 20px;
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .product-card h3 {
+            margin: 10px 0;
+        }
+        .product-card p {
+            margin: 10px 0;
+        }
+        .add-to-cart {
+            background-color: #2EA44F;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        footer .social-media a {
+            margin: 0 10px;
+            color: white;
+            text-decoration: none;
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            .hero-slider {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">VITSIN</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Landing Page -->
+        <section id="home" class="hero">
+            <div class="hero-slider">
+                <div class="slide" style="background-image: url('placeholder.jpg');">
+                    <div>
+                        <h1>Science-Driven Nutrition & Veterinary Care</h1>
+                        <p>Premium fortified foods, dehydrated ingredients, and veterinary solutions.</p>
+                        <a href="#products" class="cta-button">Shop Products</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('placeholder.jpg');">
+                    <div>
+                        <h1>One-Stop Veterinary Health Solutions</h1>
+                        <p>Boost growth, productivity & well-being of livestock.</p>
+                        <a href="#veterinary" class="cta-button">Explore Veterinary Range</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('placeholder.jpg');">
+                    <div>
+                        <h1>Fortified Rice & Wheat Flour Premixes</h1>
+                        <p>Addressing micronutrient deficiencies with precision.</p>
+                        <a href="#fortified" class="cta-button">View Fortified Products</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('placeholder.jpg');">
+                    <div>
+                        <h1>Premium Dehydrated Ingredients</h1>
+                        <p>High-quality powders, slices & extracts.</p>
+                        <a href="#dehydrated" class="cta-button">Browse Ingredients</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-categories container">
+            <h2>Featured Categories</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="placeholder.jpg" alt="Fortified Products">
+                    <h3>Fortified Products</h3>
+                    <a href="#fortified" class="cta-button">Explore</a>
+                </div>
+                <div class="product-card">
+                    <img src="placeholder.jpg" alt="Veterinary Products">
+                    <h3>Veterinary Products</h3>
+                    <a href="#veterinary" class="cta-button">Explore</a>
+                </div>
+                <div class="product-card">
+                    <img src="placeholder.jpg" alt="Dehydrated Products">
+                    <h3>Dehydrated Products</h3>
+                    <a href="#dehydrated" class="cta-button">Explore</a>
+                </div>
+                <div class="product-card">
+                    <img src="placeholder.jpg" alt="Human Range">
+                    <h3>Human Range / Others</h3>
+                    <a href="#human" class="cta-button">Explore</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose container">
+            <h2>Why Choose VITSIN</h2>
+            <ul>
+                <li>Quality Is Our Pride</li>
+                <li>R&D-Backed Formulations</li>
+                <li>Custom Solutions</li>
+            </ul>
+        </section>
+
+        <section class="featured-products container">
+            <h2>Featured Products</h2>
+            <div class="product-grid">
+                <!-- Sample featured products -->
+                <div class="product-card">
+                    <img src="placeholder.jpg" alt="Product">
+                    <h3>Sample Product</h3>
+                    <p>Description</p>
+                    <p>Price: $XX</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <!-- Repeat for more -->
+            </div>
+        </section>
+
+        <!-- Product Categories -->
+        <section id="products">
+            <div id="fortified" class="container">
+                <h2>Fortified Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Premix for Fortified Rice Kernels">
+                        <h3>Premix for Fortified Rice Kernels</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Premix for Wheat Flour">
+                        <h3>Premix for Wheat Flour</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Fortified Black Salt">
+                        <h3>Fortified Black Salt</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Fortified Pink Salt">
+                        <h3>Fortified Pink Salt</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Double Fortified Salt">
+                        <h3>Double Fortified Salt</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="veterinary" class="container">
+                <h2>Veterinary Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Calvit +">
+                        <h3>Calvit +</h3>
+                        <p>Packaging: 1LTR, 5LTR, 20LTR</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="H-VIT Uddermaxx">
+                        <h3>H-VIT Uddermaxx</h3>
+                        <p>Packaging: 250ML, 500ML</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Add more as needed -->
+                </div>
+            </div>
+
+            <div id="dehydrated" class="container">
+                <h2>Dehydrated Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Lemon Peel Powder">
+                        <h3>Lemon Peel Powder</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Add all others similarly -->
+                </div>
+            </div>
+
+            <div id="human" class="container">
+                <h2>Human Range / Others</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Wheat Germ Flour">
+                        <h3>Wheat Germ Flour</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="placeholder.jpg" alt="Purest Organic Honey">
+                        <h3>Purest Organic Honey</h3>
+                        <p>Short description.</p>
+                        <p>Price: Placeholder</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Page -->
+        <section id="about" class="container">
+            <h2>About Us</h2>
+            <p>VITSIN is part of Singh Forti Services Pvt. Ltd. Specializes in Veterinary Feed Supplements, Fortified Foods, Human Nutrition, and Dehydrated Ingredients.</p>
+            <p><strong>Mission:</strong> “Empowering healthier lives through pioneering nutrition research.”</p>
+            <p><strong>Vision:</strong> “A world where science-driven nutrition enhances human and animal well-being.”</p>
+            <p><strong>R&D Leadership:</strong> Quote by Dr. Kanwardeep Singh Dhaliwal (Director, R&D): Quality-driven research-based formulations.</p>
+            <p><strong>Key Values:</strong> Quality Is Our Pride, Consumer Trust, Innovation, Precision Formulations.</p>
+        </section>
+
+        <!-- Cart & Checkout -->
+        <section id="cart" class="container">
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <p>Subtotal: <span id="subtotal">$0</span></p>
+            <a href="#checkout" class="cta-button">Proceed to Checkout</a>
+        </section>
+
+        <section id="checkout" class="container">
+            <h2>Checkout</h2>
+            <form>
+                <label>Name: <input type="text" required></label><br>
+                <label>Email: <input type="email" required></label><br>
+                <label>Address: <textarea required></textarea></label><br>
+                <button type="submit">Place Order</button>
+            </form>
+            <div id="order-summary"></div>
+            <p>Payment integration placeholder.</p>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="container">
+            <h2>Contact Us</h2>
+            <p>Email: singhforti@gmail.com</p>
+            <p>Website: www.vitsin.in</p>
+            <p>Address: Hoshiarpur – Tanda Road, Village Pandori Khazoor, Punjab – 146113</p>
+            <p>Phone: +91 94640-33512, +91 98154-71133</p>
+            <div id="google-map-placeholder">Google Map Placeholder</div>
+            <form>
+                <label>Name: <input type="text" required></label><br>
+                <label>Email: <input type="email" required></label><br>
+                <label>Message: <textarea required></textarea></label><br>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="social-media">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+            <p>&copy; 2023 VITSIN. All rights reserved.</p>
+            <div class="quick-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Cart Functionality
+        let cart = [];
+        const cartItems = document.getElementById('cart-items');
+        const subtotal = document.getElementById('subtotal');
+
+        document.querySelector
